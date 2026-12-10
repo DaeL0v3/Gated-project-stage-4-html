@@ -1,0 +1,186 @@
+
+
+/* Baackground text and body text */
+
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url(fonts/Mocha\ Squishy.otf) 
+}
+
+
+
+body {
+    background-color: lightblue;
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: "MyCustomFont",serif;
+    font-weight: 300px;
+    font-weight: 200%;
+}
+
+.highlight {
+  color: #ff6cbd;
+  font-weight: bold;
+  font-family: 'MyCustomFont', sans-serif;
+}
+
+/* Header border */
+
+header {
+	border: 5px solid lightskyblue;
+}
+
+/* text for header2  */
+
+h2 {
+    text-align: center;
+    margin-top: 0.1vh;
+    margin-bottom: 0svh;
+    font-family: "MyCustomFont",serif;
+    font-weight: bold;
+}
+
+/* New recently text*/
+
+ .image-text-container {
+   display: flex; 
+   align-items: center;
+   gap: 15px;
+ }
+
+ /* small paragraph size */
+
+ .big-text {
+    font-size: 30px;
+ }
+
+ /* header2 color for new recently*/
+
+h2 {
+    font-size: 60px;
+    text-align: center;
+    color: rgb(228, 134, 148);
+    font-family: "MyCustomFont",serif;
+ }
+
+  /* small paragraph color*/
+
+ h3 {
+    font-size: 30px;
+    text-align: left;
+    color: rgb(115, 155, 220);
+    font-family: "MyCustomFont",serif;
+ }
+ 
+  /* border */
+p {
+    border: 5px solid lightskyblue;
+}
+
+ /*second boarder color*/
+header {
+	border: 30px solid lightpink; 
+}
+
+ /* navigation color and text size */
+nav {
+    background-color: rgb(251, 208, 237);
+    padding: 10px;
+    height: 60px;
+	 text-align: center;
+    margin-top: 0.1vh;
+    margin-bottom: 1vh;
+    font-family: "MyCustomFont",serif;
+
+}
+
+ /*small paragraph about the different phones */
+
+.header-image-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.heading-img {
+    width: 700px;
+    height: auto;
+}
+
+.header-image-container h3 {
+    margin: 60px;
+}
+
+.giant-heading {
+    font-size: 20px;
+}
+
+ /*for New Recently */
+
+.large-title {
+    font-size: 50px;
+}
+
+ /*for the text color of the available phoencases */
+
+h4 {
+    font-size: 30px;
+    text-align: left;
+    color: rgb(237, 167, 230);
+    font-family: "MyCustomFont",serif;
+}
+
+/*For the pictures*/
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.center {
+    display: block;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/*for the submit button*/
+.input-container {
+  display: flex;           
+  justify-content: center; 
+  padding: 10px;          
+}
+
+input {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+/*Bottom of the page*/
+footer {
+    background-color: rgb(227, 72, 123);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: "MyCustomFont",serif;
+}
+
+/*menu styling*/
+.menu-bar a:hover {
+  color:rgb(147, 189, 252);
+  background-color: #f0f0f0;
+  border-radius: 4px;      
+}
+
+
+body {
+  font-family: 'MyCustomFont', sans-serif;
+}
